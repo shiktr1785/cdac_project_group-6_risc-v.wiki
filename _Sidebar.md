@@ -1,3 +1,3 @@
-# Page Layout
+# Project Layout
 * [[Home]]
 * [[Directory Structure]]
