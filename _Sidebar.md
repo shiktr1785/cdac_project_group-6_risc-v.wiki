@@ -1,4 +1,5 @@
-* Home
+# Page Layout
+* [[Home]]
 * [[Directory Structure]]
-* RTL
-* Testbench
+* [[RTL]]
+* [[Testbench]]
