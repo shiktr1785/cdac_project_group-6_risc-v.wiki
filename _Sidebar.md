@@ -1,4 +1,4 @@
 * Home
-* Directory Structure
+* [[Directory Structure]]
 * RTL
 * Testbench
