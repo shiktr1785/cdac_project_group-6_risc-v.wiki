@@ -34,7 +34,7 @@ This repository contains the **design, verification, and automation setup** for 
 
 > For detailed workflow guidelines, labelling conventions, and repository structure, please refer to the `docs/` directory.
 >
-> - [Issue Creation Checklist](docs/workflow-guide/issue-checklist.md)
+> - [[Issue Creation Checklist]]
 > - [Labeling Guide](docs/workflow-guide/labeling-guide.md)
 > - [Naming Conventions](docs/workflow-guide/naming-convention.md)
 
