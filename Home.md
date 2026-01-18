@@ -32,7 +32,7 @@ This repository contains the **design, verification, and automation setup** for 
 - Communication and updates happen via **Discord**
 - Verification and checks are automated where feasible
 
-> For detailed workflow guidelines, labeling conventions, and repository structure, please refer to the `docs/` directory.
+> For detailed workflow guidelines, labelling conventions, and repository structure, please refer to the `docs/` directory.
 >
 > - [Issue Creation Checklist](docs/workflow-guide/issue-checklist.md)
 > - [Labeling Guide](docs/workflow-guide/labeling-guide.md)
