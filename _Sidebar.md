@@ -3,4 +3,6 @@
 * [[Directory Structure]]
 
 ## Workflow Guide
-* [[Labeling Guide]
+* [[Labeling Guide]]
+* [[Issue Creation Checklist]]
+* [[Naming Conventions]]
