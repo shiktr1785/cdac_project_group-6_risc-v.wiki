@@ -36,9 +36,9 @@ graph LR
     O_next <---- Decoder
 
     Decoder --"32"--> O_imme
-    Decoder --"10"--> O_op
-    Decoder --"4"--> O_rd
-    Decoder --"4"--> O_rs
+    Decoder --"11"--> O_op
+    Decoder --"5"--> O_rd
+    Decoder --"5"--> O_rs
     Decoder ----> O_sel
     Decoder ----> O_rsv
 
