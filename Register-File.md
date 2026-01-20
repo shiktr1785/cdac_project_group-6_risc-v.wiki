@@ -10,7 +10,7 @@ graph LR
     
 
     %% Left Side Interface
-    subgraph L_Signals [Instruction Memory]
+    subgraph L_Signals [Instruction Decoder]
         direction TB
         I_clk([clk])
         I_rs(["rs_addr [4:0]"])
