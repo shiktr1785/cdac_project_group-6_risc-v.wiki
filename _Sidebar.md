@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Directory Structure]]
 * [[RV32I RISC-V Architecture]]
-   * Doc
+ * Doc
 
 ## Workflow Guide
 * [[Labeling Guide]]
