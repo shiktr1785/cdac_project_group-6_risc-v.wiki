@@ -5,6 +5,7 @@
   * [[Instruction Decoder]]
   * [[ALU]]
   * [[Register File]]
+  * [[Instruction Memory]]
 
 ## Workflow Guide
 * [[Labeling Guide]]
