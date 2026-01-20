@@ -29,16 +29,16 @@ graph LR
     end
 
     %% Connections
-    I_clk ----> Decoder
-    I_instr ----> Decoder
+    I_clk --"clk_i"--> Decoder
+    I_instr --"32"--> Decoder
     I_valid ----> Decoder
     I_done ----> Decoder
     O_next <---- Decoder
 
-    Decoder ----> O_imme
-    Decoder ----> O_op
-    Decoder ----> O_rd
-    Decoder ----> O_rs
+    Decoder --"32"--> O_imme
+    Decoder --"10"--> O_op
+    Decoder --"4"--> O_rd
+    Decoder --"4"--> O_rs
     Decoder ----> O_sel
     Decoder ----> O_rsv
 
