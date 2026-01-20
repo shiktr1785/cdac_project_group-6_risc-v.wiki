@@ -4,6 +4,7 @@
 * [[RV32I RISC-V Architecture]]
   * [[Instruction Decoder]]
   * [[ALU]]
+  * [[Register File]]
 
 ## Workflow Guide
 * [[Labeling Guide]]
