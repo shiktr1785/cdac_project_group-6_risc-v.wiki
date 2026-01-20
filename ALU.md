@@ -20,8 +20,8 @@ graph LR
     %% Right Side Interface
     subgraph R_Signals [Register File]
         direction TB
-        O_out(["alu_out [31:]"])
-        O_valid([alu_out_valid])
+        O_out(["alu_data_out [31:]"])
+        O_valid([alu_data_valid])
         O_op_d([op_done])
     end
 
