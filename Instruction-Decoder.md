@@ -24,7 +24,7 @@ graph LR
         O_op([opcode 10:0])
         O_rd([rd_addr 4:0])
         O_rs([rs_addr 4:0])
-        O_sel([rs_sel])
+        O_sel([rs_addr_sel])
         O_rsv([rs_addr_valid])
     end
 
