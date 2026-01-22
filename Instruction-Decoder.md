@@ -34,7 +34,6 @@ graph LR
     I_clk --"clk_i"--> Decoder
     I_instr --"32"--> Decoder
     I_valid ----> Decoder
-    I_done ----> Decoder
     O_next <---- Decoder
     I_done <---- Decoder
 
