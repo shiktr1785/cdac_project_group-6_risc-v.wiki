@@ -1,5 +1,3 @@
-# ALU Diagram
-
 ```mermaid
 graph LR
     subgraph ALU [ALU]
@@ -11,14 +9,13 @@ graph LR
     subgraph L_Signals [Instruction Decoder]
         direction TB
         I_imme(["imme_value [31:0]"])
-        
         I_op(["opcode [3:0]"])        
     end
 
     %% Right Side Interface
     subgraph R_Signals [Register File]
         direction TB
-        I_rs_value(["rs_data [31:0]"])
+        O_rs(["rs_data [31:0]"])
         O_out(["alu_data_out [31:0]"])
         O_valid([alu_data_valid])
     end
@@ -28,7 +25,7 @@ graph LR
     I_op --"4"--> ALU
     ALU --"32"--> O_out
     ALU ----> O_valid
-    I_rs_value --"32"--> ALU
+    ALU <---- O_rs
     
 
     %% Styling for "Bigness"
@@ -38,3 +35,8 @@ graph LR
     style R_Signals fill:none,stroke:#ccc,stroke-dasharray: 5 5
 
 ```
+
+# Description
+
+- `rs_data [31:0]` is input to `ALU` from `regfile`
+
