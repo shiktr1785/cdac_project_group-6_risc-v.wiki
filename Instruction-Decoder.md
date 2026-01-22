@@ -26,7 +26,6 @@ graph LR
         O_rsv([rs_addr_valid])
         O_rwe([rd_wr_en])
         O_rsst([rs_store])
-        O_opd([op_done])
         O_rdsel([rd2_imme_sel])
 
     end
@@ -37,7 +36,7 @@ graph LR
     I_valid ----> Decoder
     I_done ----> Decoder
     O_next <---- Decoder
-    O_done <---- Decoder
+    I_done <---- Decoder
 
     Decoder --"32"--> O_imme
     Decoder --"4"--> O_op
