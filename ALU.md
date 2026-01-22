@@ -14,7 +14,7 @@ graph LR
         I_rs_value(["rs_data [31:0]"])
         I_rs_valid([rs_data_valid])
         I_rs_sel([rs_data_sel])
-        I_op(["opcode [10:0]"])        
+        I_op(["opcode [3:0]"])        
     end
 
     %% Right Side Interface
