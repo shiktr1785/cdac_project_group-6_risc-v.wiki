@@ -11,24 +11,24 @@ graph LR
     subgraph L_Signals [Instruction Decoder]
         direction TB
         I_imme(["imme_value [31:0]"])
-        I_rs_value(["rs_data [31:0]"])
+        
         I_op(["opcode [3:0]"])        
     end
 
     %% Right Side Interface
     subgraph R_Signals [Register File]
         direction TB
+        I_rs_value(["rs_data [31:0]"])
         O_out(["alu_data_out [31:0]"])
         O_valid([alu_data_valid])
     end
 
     %% Connections
     I_imme --"32"--> ALU
-    I_rs_value --"32"--> ALU
     I_op --"4"--> ALU
-
     ALU --"32"--> O_out
     ALU ----> O_valid
+    ALU <--"32"--I_rs_value
     
 
     %% Styling for "Bigness"
