@@ -36,7 +36,6 @@ graph LR
     I_instr --"32"--> Decoder
     I_valid ----> Decoder
     O_next <---- Decoder
-    O_done <---- Decoder
     I_done ----> Decoder
 
     Decoder --"32"--> O_imme
@@ -46,6 +45,7 @@ graph LR
     Decoder ----> O_rsv
     Decoder ----> O_rwe
     Decoder ----> O_rsel
+    O_done <---- Decoder
 
     %% Styling for "Bigness"
     style Decoder fill:#e1f5fe,stroke:#01579b,stroke-width:4px,color:#01579b,font-weight:bold
