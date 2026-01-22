@@ -10,11 +10,7 @@ graph LR
     %% Left Side Interface
     
     %% Left Side Interface
-    subgraph L_Signals [Global Clock]
-        direction TB
-        I_clk([clk])
-    end
-
+   
     subgraph L_Signals [Instruction Memory]
         direction TB
         I_clk([clk])
