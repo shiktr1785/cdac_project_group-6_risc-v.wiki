@@ -13,7 +13,7 @@ graph LR
         I_clk([clk])
         I_instr([instr 31:0])
         I_valid([instr_valid])
-        I_done([op_done])
+        I_done([inst_done])
         O_next([next_instr])
     end
 
@@ -27,6 +27,7 @@ graph LR
         O_rwe([rd_wr_en])
         O_rsst([rs_store])
         O_rdsel([rd2_imme_sel])
+        O_done([op_done])
 
     end
 
@@ -35,7 +36,8 @@ graph LR
     I_instr --"32"--> Decoder
     I_valid ----> Decoder
     O_next <---- Decoder
-    I_done <---- Decoder
+    O_done <---- Decoder
+    I_done ----> Decoder
 
     Decoder --"32"--> O_imme
     Decoder --"4"--> O_op
