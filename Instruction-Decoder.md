@@ -54,3 +54,8 @@ graph LR
     style R_Signals fill:none,stroke:#ccc,stroke-dasharray: 5 5
 
 ```
+
+#Description
+
+-`op_done` is input to `Decoder` from `REG-FILE`
+- `next_inst` is output of `Decoder` to `instruction-memory`
