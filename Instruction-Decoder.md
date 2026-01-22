@@ -22,9 +22,7 @@ graph LR
         direction TB
         O_imme([imme_value 31:0])
         O_op([opcode 10:0])
-        O_rd([rd_addr 4:0])
-        O_rs([rs_addr 4:0])
-        O_sel([rs_addr_sel])
+        O_rd([rs1_rs2_rd 14:0])
         O_rsv([rs_addr_valid])
     end
 
