@@ -28,7 +28,7 @@ graph LR
     I_op --"4"--> ALU
     ALU --"32"--> O_out
     ALU ----> O_valid
-    ALU <--"32"--I_rs_value
+    I_rs_value --"32"--> ALU
     
 
     %% Styling for "Bigness"
