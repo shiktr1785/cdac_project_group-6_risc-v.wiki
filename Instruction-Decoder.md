@@ -27,7 +27,7 @@ graph LR
         O_rwe([rd_wr_en])
         O_rsst([rs_store])
         O_opd([op_done])
-        O_rsel([rd2/imme])
+        O_rdsel([rd2_imme_sel])
 
     end
 
