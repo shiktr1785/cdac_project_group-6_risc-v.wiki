@@ -18,12 +18,14 @@ graph LR
     subgraph R_Signals [Instruction Decoder]
         direction TB
         O_instr(["instr [31:0]"])
+        O_val(["instr_valid"])
         O_sel([next_instr])
     end
 
     I_clk ----> Instruction
 
     Instruction --"32"--> O_instr
+    Instruction ----> O_val
     Instruction <---- O_sel
 
     %% Styling for "Bigness"
