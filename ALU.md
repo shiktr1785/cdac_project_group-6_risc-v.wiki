@@ -8,7 +8,7 @@ graph LR
     %% Left Side Interface
     subgraph L_Signals [Instruction Decoder]
         direction TB
-        I_imme(["imme_value [31:0]"])
+        I_imme(["imme_rs [31:0]"])
         I_op(["opcode [3:0]"])        
     end
 
