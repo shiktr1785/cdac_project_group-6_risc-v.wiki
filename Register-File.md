@@ -13,13 +13,13 @@ graph LR
     subgraph L_Signals [Instruction Decoder]
         direction TB
         I_clk([clk])
-        I_rs(["rs_addr [4:0]"])
-        I_valid([rs_addr_valid])
-        I_rs_sel([rs_addr_sel])
-        I_rd(["rd_addr [4:0]"])
-        I_we([wr_en])
-        I_out([alu_out 31:0])
-        I_val([alu_valid])
+        I_rs_valid([rs_addr_valid])
+        I_rd(["rs1_rs2_rd [14:0]"])
+        I_we([rd_wr_en])
+        I_opd(["op_done"])
+        I_rs(["rs_data_mux [31:0]"])
+        I_rsst(["rs_store"])
+        I_imme(["imme_data [31:0]"])
         
     end
 
@@ -27,20 +27,26 @@ graph LR
     subgraph R_Signals [ALU & Register]
         direction TB
         O_rs(["rs_data [31:0]"])
-        O_sel([rs_data_sel])
-        O_rsv([rs_data_valid])
+        
+        O_asv([alu_data_valid])
+        O_out(["alu_data_out [31:0]"])
+        
     end
 
     %% Connections
     I_clk --"clk_i"--> REG-FILE
-    I_rs--"5"--> REG-FILE
-    I_valid ----> REG-FILE
-    I_rs_sel ----> REG-FILE
+    I_rs <---- REG-FILE
+    I_rsst ----> REG-FILE
+    I_imme ----> REG-FILE
+    I_rs_valid ----> REG-FILE
+    I_we ----> REG-FILE
+    I_opd<---- REG-FILE
     I_rd ----> REG-FILE
-
+    
+    REG-FILE <---- O_out
     REG-FILE --"32"--> O_rs
-    REG-FILE ----> O_sel
-    REG-FILE ----> O_rsv
+    
+    REG-FILE <---- O_asv
 
     %% Styling for "Bigness"
     style REG-FILE fill:#e1f5fe,stroke:#01579b,stroke-width:4px,color:#01579b,font-weight:bold
