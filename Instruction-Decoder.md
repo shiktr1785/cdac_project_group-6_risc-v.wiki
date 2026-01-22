@@ -11,7 +11,7 @@ graph LR
     subgraph L_Signals [Instruction Memory]
         direction TB
         I_clk([clk])
-        I_instr([instr 31:0])
+        I_instr(["instr [31:0]"])
         I_valid([instr_valid])
         I_done([inst_done])
         O_next([next_instr])
@@ -20,9 +20,9 @@ graph LR
     %% Right Side Interface
     subgraph R_Signals [ALU & Register]
         direction TB
-        O_imme([imme_value 31:0])
-        O_op([opcode 3:0])
-        O_rs1rs2rd([rs1_rs2_rd 14:0])
+        O_imme(["imme_value [31:0]"])
+        O_op(["opcode [3:0]"])
+        O_rs1rs2rd(["rs1_rs2_rd [14:0]"])
         O_rsv([rs_addr_valid])
         O_rwe([rd_wr_en])
         O_rsst([rs_store])
@@ -44,8 +44,8 @@ graph LR
     Decoder ----> O_rsst
     Decoder ----> O_rsv
     Decoder ----> O_rwe
-    Decoder ----> O_rsel
-    O_done <---- Decoder
+    Decoder <---- O_done
+    Decoder ----> O_rdsel
 
     %% Styling for "Bigness"
     style Decoder fill:#e1f5fe,stroke:#01579b,stroke-width:4px,color:#01579b,font-weight:bold
