@@ -20,7 +20,7 @@ graph LR
     %% Right Side Interface
     subgraph R_Signals [ALU & Register]
         direction TB
-        O_imme(["imme_value [31:0]"])
+        O_imme(["imme_data [31:0]"])
         O_op(["opcode [3:0]"])
         O_rs1rs2rd(["rs1_rs2_rd [14:0]"])
         O_rsv([rs_addr_valid])
