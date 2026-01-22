@@ -17,6 +17,10 @@ graph LR
         I_valid([rs_addr_valid])
         I_rs_sel([rs_addr_sel])
         I_rd(["rd_addr [4:0]"])
+        I_we([wr_en])
+        I_out([alu_out 31:0])
+        I_val([alu_valid])
+        
     end
 
     %% Right Side Interface
