@@ -55,7 +55,7 @@ graph LR
 
 ```
 
-#Description
+# Description
 
 - `op_done` is input to `Decoder` from `REG-FILE`
 - `next_inst` is output of `Decoder` to `instruction-memory`
