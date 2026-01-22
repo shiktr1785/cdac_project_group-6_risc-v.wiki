@@ -60,5 +60,5 @@ graph LR
 - `imme_data [31:0]` is input to `REG-FILE` from `Decoder`
 - `rs_data_mux [31:0]` is input to `mux` from 'REG-FILE'
 - `op_done` is input to `Decoder` from 'REG-FILE'
-- `alu_data_out [31:0]` is input to `REG-FILE' from `ALU`
-- `alu_data_valid` is input to `REG-FILE' from `ALU`
+- `alu_data_out [31:0]` is input to `REG-FILE` from `ALU`
+- `alu_data_valid` is input to `REG-FILE` from `ALU`
