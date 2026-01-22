@@ -21,9 +21,14 @@ graph LR
     subgraph R_Signals [ALU & Register]
         direction TB
         O_imme([imme_value 31:0])
-        O_op([opcode 10:0])
-        O_rd([rs1_rs2_rd 14:0])
+        O_op([opcode 3:0])
+        O_rs1rs2rd([rs1_rs2_rd 14:0])
         O_rsv([rs_addr_valid])
+        O_rwe([rd_wr_en])
+        O_rsst([rs_store])
+        O_opd([op_done])
+        O_rsel([rd2/imme])
+
     end
 
     %% Connections
@@ -32,13 +37,15 @@ graph LR
     I_valid ----> Decoder
     I_done ----> Decoder
     O_next <---- Decoder
+    O_done <---- Decoder
 
     Decoder --"32"--> O_imme
-    Decoder --"11"--> O_op
-    Decoder --"5"--> O_rd
-    Decoder --"5"--> O_rs
-    Decoder ----> O_sel
+    Decoder --"4"--> O_op
+    Decoder --"15"--> O_rs1rs2rd
+    Decoder ----> O_rsst
     Decoder ----> O_rsv
+    Decoder ----> O_rwe
+    Decoder ----> O_rsel
 
     %% Styling for "Bigness"
     style Decoder fill:#e1f5fe,stroke:#01579b,stroke-width:4px,color:#01579b,font-weight:bold
