@@ -7,6 +7,10 @@
   * [[Register File]]
   * [[Instruction Memory]]
 
+## Verification
+
+* [[Verification Plan]]
+
 ## Workflow Guide
 * [[Labeling Guide]]
 * [[Issue Creation Checklist]]
