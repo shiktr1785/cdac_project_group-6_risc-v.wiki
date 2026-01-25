@@ -9,6 +9,7 @@
 
 ## Verification
 
+*[[UVM Verification Structure]]
 * [[Verification Plan]]
 
 ## Workflow Guide
