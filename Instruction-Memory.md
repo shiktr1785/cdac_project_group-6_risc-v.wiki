@@ -4,14 +4,18 @@
 graph LR
     subgraph Instruction [Instr-Mem]
         direction LR
-        MainBody["Instruction Memory<br/> Instruction storage rom "]
+        MainBody["Instruction Memory<br/> Instruction storage ram "]
     end
 
 
     %% Left Side Interface
-    subgraph L_Signals [Global Clock]
+    subgraph L_Signals [Global Clock & Inputs]
         direction TB
         I_clk([clk])
+        I_rstn([reset_n])
+        I_store_en([store_en])
+        I_store_addr(["store_address [5:0]"])
+        I_store_dat(["store_data [31:0]"])
     end
 
     %% Right Side Interface
@@ -23,7 +27,10 @@ graph LR
     end
 
     I_clk ----> Instruction
-
+    I_rstn ----> Instruction
+    I_store_en ----> Instruction
+    I_store_addr --"6"--> Instruction
+    I_store_dat --"32"--> Instruction
     Instruction --"32"--> O_instr
     Instruction ----> O_val
     Instruction <---- O_sel
