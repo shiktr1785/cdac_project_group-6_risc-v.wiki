@@ -11,6 +11,7 @@
 
 * [[UVM Verification Structure]]
 * [[Verification Plan]]
+* [[Assertion Table]]
 
 ## Workflow Guide
 * [[Labeling Guide]]
