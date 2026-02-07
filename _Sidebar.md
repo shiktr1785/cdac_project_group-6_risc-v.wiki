@@ -7,6 +7,11 @@
   * [[Register File]]
   * [[Instruction Memory]]
 
+## Simulation
+
+* [[Block Level]]
+* [[System Level]]
+
 ## Verification
 
 * [[UVM Verification Structure]]
